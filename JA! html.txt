@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lo que toca el alma no se olvida</title>
+  <style>
+    /* Fondo de cielo nocturno con estrellas animadas */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+      overflow: hidden;
+      color: #fff;
+      font-family: 'Georgia', serif;
+    }
+
+    /* Estrellas */
+    .stars {
+      width: 2px;
+      height: 2px;
+      background: transparent;
+      box-shadow: 
+        100px 200px #fff, 300px 400px #fff, 500px 100px #fff,
+        700px 300px #fff, 900px 600px #fff, 1100px 200px #fff,
+        1300px 500px #fff, 1500px 700px #fff, 1700px 100px #fff;
+      animation: animStars 50s linear infinite;
+    }
+
+    @keyframes animStars {
+      from { transform: translateY(0); }
+      to { transform: translateY(-1000px); }
+    }
+
+    /* Texto */
+    h1 {
+      position: absolute;
+      text-align: center;
+      font-size: 3em;
+      text-shadow: 0 0 10px rgba(255,255,255,0.8),
+                   0 0 20px rgba(173,216,230,0.6),
+                   0 0 30px rgba(135,206,250,0.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+  <h1>Lo que toca el alma no se olvida</h1>
+</body>
+</html>
